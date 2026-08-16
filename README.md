@@ -1,4 +1,3 @@
-
 # The Python Open Source Computer Science Degree
 
 This is a curated list of free courses from reputable universities like MIT, Stanford, and Princeton that satisfy the same requirements as an undergraduate Computer Science degree, minus general education.
@@ -72,7 +71,9 @@ Understanding systems gives insight into how computers work under the hood—fro
 | :-- | :--: | :--: | :--: | :--: | :-- |
 | [Build a Modern Computer from First Principles: From Nand to Tetris](https://www.coursera.org/learn/build-a-computer) | Hebrew University of Jerusalem | 6 weeks | 5 hours/week | Twice a month | Basic programming knowledge |
 | [Build a Modern Computer from First Principles: Nand to Tetris Part II](https://www.coursera.org/learn/nand2tetris2) | Hebrew University of Jerusalem | 6 weeks | 10-15 hours/week | Once a month | Part I |
-| [Introduction to Operating Systems](https://www.udacity.com/course/introduction-to-operating-systems--ud923) | Georgia Tech | 8 weeks | 5-8 hours/week | Self-paced | Nand to Tetris II |
+| [Operating Systems and You: Becoming a Power User](https://www.coursera.org/learn/os-power-user) | Google | 4 weeks | 4-6 hours/week | Self-paced | Nand to Tetris II |
+| [Operating Systems](https://www.coursera.org/learn/operating-systems-umich) | University of Michigan | 10 weeks | 5-8 hours/week | Self-paced | Nand to Tetris II |
+| [Operating Systems and System Programming](https://www.coursera.org/learn/os-system-programming) | UC Santa Cruz | 8 weeks | 6-8 hours/week | Self-paced | Nand to Tetris II |
 
 ## Theory
 
